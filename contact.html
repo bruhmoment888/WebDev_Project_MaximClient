@@ -3,6 +3,7 @@
 <head>
 <title>AniTalk-About</title>
 <link rel="stylesheet" href="contactStyle.css">
+<script src="contact.js"></script>
 <style>
 body {
   margin: 0;
@@ -73,27 +74,29 @@ ul li a:hover {
 
 <div class="divCenter">
   <div class="centerBox">
-    <form class="font" id="container">
-    <label for="fullname">Full Name : </label>
-    <input type="text" id="fullname" name="fullname"><br>
+    <form class="font" id="container" onsubmit="return validateForm(event)">
+
+    <label for="name">Full Name : </label>
+    <input type="text" id="name" name="name"><br>
 
     <br><label for="email">Email Address : </label>
     <input type="email" id="email" name="email"><br><br>
 
-    <label for="contact">Preferred Contact Method : </label><br>
+    <label for="contact">Preferred Contact Method : </label>
     <select id="contact" name="contact">
+        <option value="none">None</option>
         <option value="email">Email</option>
         <option value="phone">Phone</option>
-        <option value="none">None</option>
     </select><br><br>
 
     <label for="message">Message</label>
     <textarea id="message" name="message"></textarea>
 
     <button type="submit">Send</button>
+
   </form>
   </div>
 </div>
-
+<script src="contact.js"></script>
 </body>
 </html>
