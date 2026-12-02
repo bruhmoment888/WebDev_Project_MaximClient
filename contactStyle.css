@@ -1,0 +1,57 @@
+#myHeader{
+    padding: 1px;
+    color: #870a01;
+    margin: auto;
+    background-color: white;
+}
+
+.bodyText{
+    text-align: center;
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    padding-top: 20px;
+}
+
+.font {
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.centerBox {
+  background-color: white;
+  width: 300px;
+  border: 6px inset black;
+  padding: 50px;
+  margin: 20px;
+  
+}
+
+.divCenter {
+  display: flex; 
+  flex-direction: row; 
+  align-items: center; 
+  justify-content: center;
+}
+
+a {
+    transition: transform .2s;
+}
+
+a:hover {
+  -ms-transform: scale(1.5); /* IE 9 */
+  -webkit-transform: scale(1.5); /* Safari 3-8 */
+  transform: scale(1.5); 
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}

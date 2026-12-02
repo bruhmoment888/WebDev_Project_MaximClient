@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<title>AniTalk-About</title>
+<link rel="stylesheet" href="contactStyle.css">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:  #870a01;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+ul li {
+  flex: 1;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+@media screen and (max-width: 768px) {
+
+    ul {
+        flex-direction: column;
+    }
+
+    ul li {
+        width: 100%;
+    }
+
+    ul li a {
+        text-align: center;
+    }
+    #myHeader {
+        font-size: 2rem;
+        text-align: center;
+        margin-left: 0;
+    }
+}
+
+</style>
+</head>
+<body>
+<h1 id ="myHeader" class="font">AniTalk</h1>
+<ul class="font">
+  <li><a href="./Index.html">Home</a></li>
+  <li><a href="debates">Debates/Channels</a></li>
+  <li><a href="./profile.html">Profile</a></li>
+  <li><a href="./about.html">About</a></li>
+</ul>
+<br>
+
+<div class="divCenter">
+  <div class="centerBox">
+    <form class="font" id="container">
+    <label for="fullname">Full Name : </label>
+    <input type="text" id="fullname" name="fullname"><br>
+
+    <br><label for="email">Email Address : </label>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="contact">Preferred Contact Method : </label><br>
+    <select id="contact" name="contact">
+        <option value="email">Email</option>
+        <option value="phone">Phone</option>
+        <option value="none">None</option>
+    </select><br><br>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message"></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+  </div>
+</div>
+
+</body>
+</html>
